@@ -12,6 +12,6 @@ public class Main {
         System.out.println("Hello");
 
         Libro libro = new Libro();
-        System.out.println(moto.getBrand());
+        System.out.println(libro.getBrand());
     }
 }
